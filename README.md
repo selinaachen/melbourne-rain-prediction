@@ -6,7 +6,7 @@ Binary classification project predicting daily rainfall in the Melbourne area us
 
 Given historical Australian weather observations (2008–2017), this project builds a model to answer: **will it rain today in Melbourne?**
 
-A key design choice is reframing the original dataset's target. The raw data frames the problem as "predict tomorrow's rain," but several features (e.g., total daily rainfall, evaporation) require the full day to measure — creating data leakage. Instead, the model predicts **today's rain using yesterday's weather data**, which is both leakage-free and more practically deployable.
+A key design choice is reframing the original dataset's target. The raw data frames the problem as "predict tomorrow's rain," but several features (e.g., total daily rainfall, evaporation) require the full day to measure, creating data leakage. Instead, the model predicts **today's rain using yesterday's weather data**, which is both leakage-free and more practically deployable.
 
 ## Results
 
@@ -33,7 +33,7 @@ Both models meaningfully outperform the baseline. The dataset is class-imbalance
 ## Setup
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/melbourne-rain-prediction.git
+git clone https://github.com/selinaachen/melbourne-rain-prediction.git
 cd melbourne-rain-prediction
 pip install -r requirements.txt
 jupyter notebook australia_rain_prediction.ipynb
